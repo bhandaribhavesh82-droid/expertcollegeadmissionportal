@@ -1,0 +1,37 @@
+[
+  {
+    "id": 25101550455,
+    "name": "bhavesh",
+    "score": 90.0,
+    "branch": "CSE",
+    "allocated": false
+  },
+  {
+    "id": 3,
+    "name": "abhash",
+    "score": 33.0,
+    "branch": "CSE",
+    "allocated": false
+  },
+  {
+    "id": 63,
+    "name": "harsh",
+    "score": 50.0,
+    "branch": "CSE",
+    "allocated": false
+  },
+  {
+    "id": 31,
+    "name": "aryan",
+    "score": 60.0,
+    "branch": "CSE",
+    "allocated": false
+  },
+  {
+    "id": 43,
+    "name": "chetan",
+    "score": 23.0,
+    "branch": "CSE",
+    "allocated": false
+  }
+]
